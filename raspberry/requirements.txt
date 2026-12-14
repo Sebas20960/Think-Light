@@ -1,0 +1,7 @@
+ncnn
+opencv-python
+numpy
+pyyaml
+websockets
+lap            # asignación de ByteTrack (bytetrack_np.py)
+# ultralytics  # opcional, solo con MOTOR = "ultralytics" en conteo4.py
