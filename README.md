@@ -60,15 +60,6 @@ Más detalles en [laptop/README.md](laptop/README.md).
 La Pi y la laptop deben estar en la misma red y usar el mismo token (`LAPTOP_TOKEN` en
 `conteo4_laptop.py` y `--token` en `app.py`; por defecto `cambia-esto`).
 
-## Resultados
-
-| Medición | Valor |
-|---|---|
-| mAP50 del modelo (prueba, calles de Perú) | 0,65 |
-| Precisión (prueba, calles de Perú) | 0,87 |
-| Análisis por segundo en la Pi 4 (4 cámaras) | 17,4 |
-| Análisis por segundo por cámara | 4,4 |
-| Temperatura de la CPU en uso continuo | 53-56 °C |
 
 El entrenamiento del agente se hizo en SUMO y no forma parte de este repositorio;
 `raspberry/semaforo/modelo.npz` contiene la red ya entrenada.
