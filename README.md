@@ -1,8 +1,8 @@
 # Think Light
 
-Semáforo inteligente para el cruce de la Av. Universitaria con Dulanto y La Mar (Lima).
+Semáforo inteligente para su uso en una interseccion con cuatro avenidas.
 Una Raspberry Pi 4 cuenta los vehículos de cuatro cámaras con YOLO y un agente de
-aprendizaje por refuerzo decide qué calles tienen verde. Desde una laptop se ve el cruce,
+aprendizaje por refuerzo decide qué calles tienen verde. Desde una laptop o PC se ve el cruce,
 las cámaras y el historial, y se controla la Pi.
 
 ```
